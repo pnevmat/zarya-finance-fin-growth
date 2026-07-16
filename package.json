@@ -5,8 +5,8 @@
   "source": "src/*.html",
   "homepage": "https://github.com/pnevmat",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build",
+    "start": "node init && parcel",
+    "build": "node init && parcel build",
     "predeploy": "npm run build -- --public-url=/pnevmat/",
     "deploy": "netlify deploy -p"
   },
